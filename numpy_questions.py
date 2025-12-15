@@ -41,14 +41,12 @@ def max_index(X):
     j = 0
 
     # TODO
-    
     if not isinstance(X, np.ndarray):
         raise ValueError("Input is not a numpy array")
     if X.ndim != 2:
         raise ValueError("Input array is not 2D")
     max_pos = np.unravel_index(np.argmax(X, axis=None), X.shape)
     i, j = max_pos
-
     return i, j
 
 
